@@ -30,7 +30,7 @@ gno test ./...
 gno run ./...
 ```
 
-The package path is `gno.land/r/cunyadasilva/tavernledger`.
+The package path is `gno.land/r/g1wxnp6neaun6ttxxw39jnsxdl3ygrlg4m5y3gyz/tavernledger`.
 
 ## Deploy
 
@@ -41,7 +41,7 @@ export GNOKEY_HOME="$PWD/.gnokey"
 export RPC="https://rpc.onyx.testnets.gno.land:443"
 
 gnokey maketx addpkg tavernledger \
-  --pkg-path gno.land/r/cunyadasilva/tavernledger \
+  --pkg-path gno.land/r/g1wxnp6neaun6ttxxw39jnsxdl3ygrlg4m5y3gyz/tavernledger \
   --pkg-dir . \
   --send "" \
   --gas-wanted 20000000 \
@@ -64,6 +64,11 @@ Deployment and interaction transactions are linked in `DEPLOYMENT.md` after the 
 
 - [x] Realm implementation
 - [x] Local unit tests
-- [ ] Onyx testnet deployment
-- [ ] Demo video
+- [x] Onyx testnet deployment
+- [x] Live guestbook and tip proof
+- [x] Demo video
 - [ ] DoraHacks submission
+
+Live page: https://latest.testnets.gno.land/r/g1wxnp6neaun6ttxxw39jnsxdl3ygrlg4m5y3gyz/tavernledger
+
+Demo: https://cunyadasilva.github.io/tavern-ledger/

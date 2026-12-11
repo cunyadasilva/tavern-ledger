@@ -19,7 +19,7 @@ Deploy (after wallet is funded):
 ```bash
 GNOKEY_HOME=/root/scripts/tavern-ledger/.gnokey \
   gnokey maketx addpkg tavernledger \
-  --pkg-path gno.land/r/cunyadasilva/tavernledger \
+  --pkg-path gno.land/r/g1wxnp6neaun6ttxxw39jnsxdl3ygrlg4m5y3gyz/tavernledger \
   --pkg-dir . \
   --send "" \
   --gas-wanted 20000000 \
@@ -47,7 +47,7 @@ func Enter(cur realm, name, message string) {
 - **NEVER** commit `.gnokey`, passwords, mnemonics, or funded private keys.
 - **NEVER** add external imports to the realm; Gno.land testnet must resolve every dependency.
 - **ALWAYS** run `gno test ./...` before deploying.
-- The deployed package path is `gno.land/r/cunyadasilva/tavernledger`.
+- The deployed package path is `gno.land/r/g1wxnp6neaun6ttxxw39jnsxdl3ygrlg4m5y3gyz/tavernledger`.
 
 ## Dependencies
 
@@ -59,7 +59,7 @@ func Enter(cur realm, name, message string) {
 - `GNOKEY_HOME=/root/scripts/tavern-ledger/.gnokey`
 - `RPC=https://rpc.onyx.testnets.gno.land:443`
 - `CHAIN_ID=onyx-1`
-- `PKG_PATH=gno.land/r/cunyadasilva/tavernledger`
+- `PKG_PATH=gno.land/r/g1wxnp6neaun6ttxxw39jnsxdl3ygrlg4m5y3gyz/tavernledger`
 - `FAUCET=https://faucet.onyx.testnets.gno.land`
 
 ## Error Handling
