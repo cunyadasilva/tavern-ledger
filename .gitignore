@@ -1,0 +1,7 @@
+.gnokey/
+.gnokey.pass
+.wallet*
+.hcaptcha.token
+.chrome-faucet*/
+*.log
+*.png
