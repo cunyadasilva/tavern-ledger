@@ -67,8 +67,10 @@ Deployment and interaction transactions are linked in `DEPLOYMENT.md` after the 
 - [x] Onyx testnet deployment
 - [x] Live guestbook and tip proof
 - [x] Demo video
-- [ ] DoraHacks submission
+- [x] DoraHacks submission
 
 Live page: https://latest.testnets.gno.land/r/g1wxnp6neaun6ttxxw39jnsxdl3ygrlg4m5y3gyz/tavernledger
 
 Demo: https://cunyadasilva.github.io/tavern-ledger/
+
+Build: https://dorahacks.io/build/54175 (Gnome Tavern submission under review)
